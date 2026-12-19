@@ -1,6 +1,6 @@
 # Amiga 3000 internal drive mount
 
-A 3D-printed mount that fits the Nano-Tek and an ESP32-S3 SuperMini in an Amiga 3000's internal floppy drive position. It's built on the A3000's own drive mounting plate: the plate, its two tray clips, the upright front tab and the 94 × 70 mm drive screw holes are unchanged. The standoffs for the Nano-Tek and a cradle for the ESP32 are added to the plate's flat face.
+A 3D-printed mount that fits the Nano-Tek and an ESP32-S3 SuperMini in an Amiga 3000's internal floppy drive position. It's built on _antongale_'s [Amiga 3000 Drive Mount](https://www.thingiverse.com/thing:3086525) plate: the plate, its two tray clips, the upright front tab and the 94 × 70 mm drive screw holes are unchanged. The standoffs for the Nano-Tek and a cradle for the ESP32 are added to the plate's flat face.
 
 As with the [Amiga 500](../a500-internal-bracket/) and [Amiga 1200](../a1200-internal-bracket/) brackets, the ESP32 plugs into the Nano-Tek's USB-C port through a straight USB-C coupler, and the cradle carries its weight.
 
@@ -31,7 +31,7 @@ Each version's folder has the STEP and STL files for both, the OpenSCAD source a
 ## Folder layout
 
 ```
-a3000_drive_mount.stl   The original A3000 drive mounting plate; both .scad files import it
+a3000_drive_mount.stl   antongale's A3000 drive mounting plate (CC BY-SA); both .scad files import it
 images/                 Photo and comparison render
 rotated/                Rotated version (recommended): .scad, STEP + STL, renders, README
 original/               Original version (needs a vertical Berg): .scad, STEP + STL, renders, README
@@ -61,4 +61,5 @@ The OpenSCAD `.scad` files are the parametric source. The STEP files are exporte
 
 ## Credits
 
-- The drive mounting plate (`a3000_drive_mount.stl`) is an existing A3000 drive mount design; the Nano-Tek standoffs, ESP32 cradle, carrier and snap pins are added to it.
+- The drive mounting plate (`a3000_drive_mount.stl`) is _antongale_'s [Amiga 3000 Drive Mount](https://www.thingiverse.com/thing:3086525) (CC BY-SA), included unchanged. The Nano-Tek standoffs, ESP32 cradle, carrier and snap pins are added to it.
+- Because these parts are built on a CC BY-SA design, they are shared under the same licence, [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -71,3 +71,7 @@ openscad -D 'part="pins"'    -o nanotek_a3000_original_pins.stl      nanotek_a30
 | `carrier_t` | 1.6 | Multi-piece carrier thickness |
 | `pin_hole`, `pin_barb`, `pin_slot` | 3.3, 0.5, 0.9 | Snap pin fit |
 | `pin_spots` | | Pin positions and head angles |
+
+## Credits
+
+Built on _antongale_'s [Amiga 3000 Drive Mount](https://www.thingiverse.com/thing:3086525) (CC BY-SA); see the [main README](../README.md#credits).

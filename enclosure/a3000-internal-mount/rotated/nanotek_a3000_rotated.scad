@@ -1,7 +1,8 @@
 // ============================================================================
 //  Nano-Tek -> Amiga 3000 drive mount, ROTATED version (recommended)
 //  Adds Nano-Tek standoffs and an ESP32-S3 SuperMini cradle to an existing
-//  A3000 drive mounting plate (a3000_drive_mount.stl), leaving the plate's own
+//  A3000 drive mounting plate (a3000_drive_mount.stl: antongale's "Amiga 3000
+//  Drive Mount", https://www.thingiverse.com/thing:3086525, CC BY-SA), leaving the plate's own
 //  features untouched: the 94 x 70 mm drive screw holes, the two tray clips and
 //  the upright front tab.
 //
